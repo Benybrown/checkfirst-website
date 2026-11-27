@@ -926,12 +926,12 @@ export const commercialPages: Record<string, CommercialPageContent> = {
   "/vanta-vendor-risk-alternative": {
     path: "/vanta-vendor-risk-alternative",
     eyebrow: "Vanta vendor risk alternative",
-    title: "Vanta alternative for vendor risk — focused audit evidence, not full GRC",
+    title: "Vanta Alternative Focused on Vendor Risk Evidence",
     lead:
       "Need a Vanta alternative for vendor risk only? CheckFirst delivers SOC 2 and ISO 27001 vendor-risk evidence (questionnaires, scans, remediation, approval records) without a full GRC platform rollout — public pricing, multilingual, works beside broader stacks.",
     cta: "See vendor-risk workflow",
     // Phase1 2026-08-13 Vanta-alt CTR sprint #1 (branch only until website deploy OK)
-    metadataTitle: "Vanta TPRM Alternative | Checkfirst",
+    metadataTitle: "Vanta Alternative for Vendor Risk Management",
     metadataDescription:
       "Explore Checkfirst for vanta TPRM alternative, with a practical overview for teams comparing available options and deciding what fits their workflow.",
     keywords: ["Vanta vendor risk alternative", "Vanta alternative", ...commonSocIsoKeywords],
@@ -973,6 +973,14 @@ export const commercialPages: Record<string, CommercialPageContent> = {
         title: "Fast proof of value",
         description:
           "Start with five to ten critical vendors and prove whether the workflow solves the audit blocker before a large rollout.",
+      },
+      {
+        title: "Narrow Scope vs Full Compliance Platforms",
+        description: "Focusing on a dedicated Vendor Risk Management (TPRM) scope rather than building a broad GRC suite delivers immediate, high-impact risk reduction without the massive cost and administrative overhead of an enterprise-wide system. Customers frequently complain about slow, expensive implementations that require external consultants, as well as clunky, outdated user interfaces that bury simple daily tasks under enterprise bureaucracy. For example, a mid-sized fintech company cut its vendor onboarding time from six weeks to four days and avoided a $150,000+ implementation project by dropping an enterprise GRC suite in favor of a narrow, vendor-risk-only workflow. Rather than forcing every new software purchase through a heavy, multi-module governance platform, the company isolated the exact bottleneck—security reviews during procurement—and solved only that problem.",
+      },
+      {
+        title: "AI-Assisted Evidence and Human Oversight",
+        description: "The most effective systems use a \"Human-in-the-Loop\" (HITL) architecture where AI handles the tedious extraction and drafting while humans retain 100% of the sign-off and risk acceptance authority. Modern AI collects and organizes vendor evidence through automated ingestion and mapping, citation-backed verification that eliminates \"black box\" guessing, and contextual risk triage versus final decision-making. In an AI-assisted vendor risk workflow, humans serve as the final decision-makers, contextual evaluators, and legally accountable approvers, never just passive rubber stamps. While the AI drafts the report and organizes the facts, regulatory frameworks such as SOC 2, ISO 27001, GDPR, and DORA require a named human being to own the risk decision. When signing off on an AI-generated vendor assessment, humans perform critical roles including verifying citations against edge cases, applying business context to inherent risk, and negotiating and enforcing remediation. Buyers should watch out for \"black-box\" AI tools that generate answers without clickable document citations, train public models on confidential vendor files, or hide manual human labor behind claims of full automation. Because compliance and vendor risk require defensible audit trails, a flashy AI demo can easily become a liability during a real regulatory audit. When evaluating AI-assisted compliance or vendor risk platforms, scrutinize red flags such as a lack of verifiable citations, weak data privacy and model training policies, \"fake AI\" where human-in-the-loop is disguised as software, and superficial \"wrapper\" features without workflow integration.",
       },
     ],
     evidenceTitle: "What to compare before choosing a vendor-risk tool",
