@@ -183,6 +183,7 @@ export function HomeContent() {
   const pricingPlans = tx.pricing.plans.map((p) => ({
     name: t(p.name, lang),
     price: t(p.price, lang),
+    period: t(p.period, lang),
     note: t(p.note, lang),
     highlight: p.highlight,
   }));
@@ -514,7 +515,7 @@ export function HomeContent() {
           title={t(tx.pricing.title, lang)}
           description={t(tx.pricing.description, lang)}
         />
-        <div className="grid gap-5 sm:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {pricingPlans.map((plan) => (
             <div
               key={plan.name}
@@ -543,6 +544,15 @@ export function HomeContent() {
                 }`}
               >
                 {plan.price}
+                {plan.period && (
+                  <span
+                    className={`ml-1 font-body text-[15px] tracking-normal ${
+                      plan.highlight ? "text-white/60" : "text-muted"
+                    }`}
+                  >
+                    {plan.period}
+                  </span>
+                )}
               </p>
               <p
                 className={`mt-2 font-body text-[13.5px] ${
