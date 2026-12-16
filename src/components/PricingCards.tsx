@@ -191,24 +191,9 @@ export function PricingCards() {
                     isHighlight ? "text-white" : "text-foreground"
                   }`}
                 >
-                  {plan.price}
-                </span>
-                <span
-                  className={`font-body text-[14px] ${
-                    isHighlight ? "text-muted" : "text-muted"
-                  }`}
-                >
-                  {plan.period}
+                  {plan.period ? "Contact us" : plan.price}
                 </span>
               </div>
-              <p
-                className={`mt-2 font-mono text-[11px] uppercase tracking-[0.1em] ${
-                  isHighlight ? "text-muted" : "text-muted"
-                }`}
-              >
-                {plan.yearly}
-                {plan.period ? " · billed annually" : ""}
-              </p>
 
               <div className="mt-auto pt-8">
                 {plan.checkout ? (
