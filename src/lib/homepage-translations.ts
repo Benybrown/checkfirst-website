@@ -327,50 +327,20 @@ export const translations = {
     plans: [
       {
         name: t("Starter", "Starter", "Starter", "المبتدئ"),
-        price: t("$249", "$249", "$249", "$249"),
-        period: t("/mo", "/mois", "/mes", "/شهر"),
-        note: t(
-          "$2,988/yr · billed annually",
-          "$2,988/an · facturé annuellement",
-          "$2,988/año · facturado anualmente",
-          "$2,988/سنة · يُفوتر سنويًا"
-        ),
+        price: t("Contact us", "Contactez-nous", "Contáctenos", "اتصل بنا"),
+        note: t("25 ProvEye scans/mo", "25 scans ProvEye/mois", "25 escaneos ProvEye/mes", "25 فحص ProvEye/شهر"),
         highlight: false,
       },
       {
         name: t("Professional", "Professionnel", "Profesional", "المحترف"),
-        price: t("$499", "$499", "$499", "$499"),
-        period: t("/mo", "/mois", "/mes", "/شهر"),
-        note: t(
-          "$5,988/yr · billed annually",
-          "$5,988/an · facturé annuellement",
-          "$5,988/año · facturado anualmente",
-          "$5,988/سنة · يُفوتر سنويًا"
-        ),
-        highlight: false,
-      },
-      {
-        name: t("Scale", "Scale", "Scale", "التوسع"),
-        price: t("$999", "$999", "$999", "$999"),
-        period: t("/mo", "/mois", "/mes", "/شهر"),
-        note: t(
-          "$11,988/yr · billed annually",
-          "$11,988/an · facturé annuellement",
-          "$11,988/año · facturado anualmente",
-          "$11,988/سنة · يُفوتر سنويًا"
-        ),
+        price: t("Contact us", "Contactez-nous", "Contáctenos", "اتصل بنا"),
+        note: t("Unlimited assessments", "Évaluations illimitées", "Evaluaciones ilimitadas", "تقييمات غير محدودة"),
         highlight: true,
       },
       {
         name: t("Enterprise", "Entreprise", "Empresa", "المؤسسة"),
         price: t("Custom", "Sur mesure", "Personalizado", "مخصص"),
-        period: t("", "", "", ""),
-        note: t(
-          "Starting at $18,000/yr",
-          "À partir de $18,000/an",
-          "Desde $18,000/año",
-          "ابتداءً من $18,000/سنة"
-        ),
+        note: t("Dedicated instance", "Instance dédiée", "Instancia dedicada", "نسخة مخصصة"),
         highlight: false,
       },
     ],
