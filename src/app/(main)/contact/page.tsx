@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Section } from "@/components/Section";
 import { Card } from "@/components/Card";
+import { DemoCalendar } from "@/components/DemoCalendar";
 import { ContactForm } from "@/components/ContactForm";
 import { defaultOgImage, defaultTwitterImages } from "@/lib/seo";
 
@@ -102,32 +103,7 @@ export default function ContactPage() {
             Book a personalised demo with our team. We&apos;ll walk you through
             the platform, run a live assessment, and answer your questions.
           </p>
-          <p className="mt-4 max-w-2xl font-body text-[15.5px] leading-[1.7] text-muted">
-            Use this page if you want to evaluate CheckFirst for vendor security
-            assessments, TPRM software, AI-assisted supplier due diligence, or a
-            managed third-party risk program. Share your current vendor review
-            process, the number of suppliers you assess, and the frameworks you
-            care about so the demo can focus on your real workflow.
-          </p>
-          <p className="mt-4 max-w-2xl font-body text-[15.5px] leading-[1.7] text-muted">
-            We can also help clarify implementation questions such as WordPress
-            or website setup, security questionnaire workflows, CSA CCM mapping,
-            supplier evidence review, procurement handoff, and how CheckFirst
-            fits beside your existing compliance process.
-          </p>
-          <p className="mt-4 max-w-2xl font-body text-[15.5px] leading-[1.7] text-muted">
-            If you already have a vendor inventory, bring a sample supplier,
-            questionnaire, or assessment pain point. We will show how CheckFirst
-            turns that into an assessment workflow with intake, evidence
-            collection, AI-assisted review, risk decisioning, remediation
-            tracking, and reporting for stakeholders.
-          </p>
-          <p className="mt-4 max-w-2xl font-body text-[15.5px] leading-[1.7] text-muted">
-            After the call, you should understand which assessment path fits
-            your team, what data you need to start, and whether software,
-            managed service support, or a combined approach is the right next
-            step.
-          </p>
+          <DemoCalendar />
         </div>
       </section>
 
@@ -201,7 +177,7 @@ export default function ContactPage() {
 
           {/* Right: Form */}
           <div className="rounded-[18px] border border-line bg-canvas-raised p-7 sm:p-10">
-            <ContactForm />
+            <div id="demo-request" className="scroll-mt-32"><ContactForm /></div>
           </div>
         </div>
       </Section>
